@@ -21,6 +21,7 @@
         </script>
     @endguest
     <title>@yield('title', 'English Cards')</title>
+    @yield('meta')
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body>

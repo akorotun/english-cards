@@ -3,6 +3,21 @@
 @section('title', 'English Cards — вчіть слова у своєму темпі')
 @section('layout-class', 'welcome-layout')
 
+@section('meta')
+    <meta property="og:title" content="English Cards — картки для вивчення англійської">
+    <meta property="og:description" content="Вивчайте англійські слова легко та ефективно. Режими навчання й перевірки, рівні A1–A2.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="{{ asset('images/og/english-cards.png') }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:locale" content="uk_UA">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="English Cards — картки для вивчення англійської">
+    <meta name="twitter:description" content="Вивчайте англійські слова легко та ефективно. Режими навчання й перевірки, рівні A1–A2.">
+    <meta name="twitter:image" content="{{ asset('images/og/english-cards.png') }}">
+@endsection
+
 @section('content')
     <section class="welcome-hero" aria-labelledby="page-title">
         <div class="welcome-introduction">
